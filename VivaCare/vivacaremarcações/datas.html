@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VivaCare - Agendamento</title>
+    <link rel="icon" type="image/png" href="/imagens/logo do site.png">
+    <link rel="stylesheet" href="datas.css">
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div>
+
+            <img src="/imagens/logo do site.png" class="logo" alt="Logo VivaCare">
+
+        </div>
+
+        <h1 class="titulodosite">VivaCare</h1>
+
+        <nav class="links">
+
+            <a href="/vivacareinicio/pagina1.html">Início</a>
+            <a href="/vivacaremarcações/servicos.html">Serviços</a>
+            <a href="/vivacarecontatenos/contatenos.html">Contate-nos</a>
+            <a href="/vivacarecadastro/cadastro.html" class="loginecadastro">Cadastro/Login</a>
+
+        </nav>
+
+    </header>
+
+    <h2 class="titulodatas">Selecione a Data e o Horário</h2>
+
+    <table id="tabela-datas" class="tabela-estilizada">
+
+        <thead>
+
+            <tr>
+
+                <th class="escolher">Escolher</th>
+                <th class="dia">Dia</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="lista-dias">
+            
+        </tbody>
+
+    </table>
+
+
+    <h3>Horários Disponíveis</h3>
+
+
+    <table id="tabela-horarios" class="tabela-estilizada">
+
+        <thead>
+
+            <tr>
+
+                <th class="escolher2">Escolher</th>
+                <th class="horario">Horário</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="lista-horarios">
+
+            <tr>
+
+                <td><input type="radio" name="horario" value="08:00" disabled></td>
+                <td>08:00</td>
+
+            </tr>
+
+            <tr>
+
+                <td><input type="radio" name="horario" value="09:50" disabled></td>
+                <td>09:50</td>
+
+            </tr>
+
+            <tr>
+
+                <td><input type="radio" name="horario" value="13:10" disabled></td>
+                <td>13:10</td>
+
+            </tr>
+
+            <tr>
+
+                <td><input type="radio" name="horario" value="14:20" disabled></td>
+                <td>14:20</td>
+
+            </tr>
+
+            <tr>
+
+                <td><input type="radio" name="horario" value="15:00" disabled></td>
+                <td>15:00</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <div class="botoes">
+
+        <a class="confirmacao"  href="/vivacareprofile/profile.html">Confirmar consulta</a>
+
+        <a class="botaovoltar" href="/vivacaremarcações/servicos.html">Voltar</a>
+
+    </div>
+
+    <div id="aviso" class="aviso" style="display: none;">
+
+        <p>Por favor, selecione uma data e um horário antes de confirmar.</p>
+
+        <button onclick="fecharAviso()">Fechar</button>
+
+    </div>
+
+    <script src="/vivacaremarcações/datas.js"></script>
+    
+</body>
+
+</html>

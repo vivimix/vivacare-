@@ -1,0 +1,154 @@
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url(/imagens/VivaCare.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+    margin-top: 3%;
+}
+
+.titulodosite {
+    display: flex;
+    margin-left: 9%;
+    margin-top: -4.7%;
+    font-size: 30px;
+    color: #66b881;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+}
+
+.links {
+    display: flex;
+    gap: 40px;
+    margin: -3% 60px 0 35%;
+}
+
+.links a {
+    color: #545454;
+    font-size: 34px;
+    text-decoration: none;
+}
+
+.botao1,
+.botao2,
+.botao3 {
+    color: #545454;
+    font-size: 34px;
+}
+
+.loginecadastro {
+    background-color: #fff;
+    padding: 6px 18px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.loginecadastro:hover {
+    background-color: #e4e4e4;
+    transform: scale(1.03);
+    color: #545454;
+}
+
+.loginecadastro {
+    margin-top: -11px;
+}
+
+.tituloexames {
+    margin: auto;
+    font-size: 200%;
+    font-family: "Belleza", sans-serif;
+    margin-top: 5%;
+    margin-bottom: 2%;
+    margin-left: 44%;
+    margin-right: 50%;
+    color: #00796b;
+}
+
+table {
+    width: 80%;
+    height: auto;
+    margin-left: 10%;
+    border-collapse: collapse;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #e4acac;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    background-color: #f9f9f9;
+}
+
+th {
+    background-color: #12815c;
+    font-weight: bold;
+    color: #66b881;
+}
+
+tr:hover {
+    background-color: #2da1d6;
+    transition: background-color 0.3s ease;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.2);
+    accent-color: #40c26b;
+}
+
+.color1,
+.color2,
+.color3 {
+    color: #f9f9f9;
+}
+
+
+.proximo {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+
+.botaoproximo {
+    background-color: #12815c;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.botaoproximo:hover {
+    background-color: #e4e4e4;
+    transform: scale(1.03);
+    color: #545454;
+}
+
+.botaoproximo{
+    display:flex;
+   
+}
+
+.proximo{
+    display: flex;
+    margin-left: 45%;
+    margin-bottom: 2%;
+}
+

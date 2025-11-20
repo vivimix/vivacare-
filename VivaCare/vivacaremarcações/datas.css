@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  background-image: url(/imagens/VivaCare.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  color: #333;
+}
+
+.logo {
+  height: 100px;
+  width: auto;
+  margin-top: 3%;
+}
+
+.titulodosite {
+  display: flex;
+  margin-left: 9%;
+  margin-top: -4.7%;
+  font-size: 30px;
+  color: #66b881;
+  font-family: "Belleza", sans-serif;
+  font-weight: 400;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+  margin: -3% 60px 0 35%;
+}
+
+.links a {
+  color: #545454;
+  font-size: 34px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #12815c;
+}
+
+.loginecadastro {
+  background-color: #ffffff;
+  padding: 6px 18px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.loginecadastro:hover {
+  background-color: #e4e4e4;
+  transform: scale(1.03);
+  color: #545454;
+}
+
+.titulodatas,
+h3 {
+  text-align: center;
+  font-family: "Belleza", sans-serif;
+  color: #00796b;
+  font-size: 200%;
+  margin-top: 5%;
+  margin-bottom: 2%;
+  letter-spacing: 1px;
+}
+
+.tabela-estilizada {
+  width: 80%;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-estilizada thead {
+  background-color: #12815c;
+  color: #f9f9f9;
+  font-weight: bold;
+  text-align: left;
+}
+
+.tabela-estilizada th,
+.tabela-estilizada td {
+  padding: 14px 20px;
+  border: none;
+  text-align: left;
+}
+
+.tabela-estilizada tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.escolher,
+.escolher2,
+.dia,
+.horario {
+  color: #f9f9f9;
+}
+
+input[type="radio"] {
+  transform: scale(1.2);
+  accent-color: #40c26b;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 50px;
+  margin-bottom: 60px;
+}
+
+.confirmacao,
+.botaovoltar {
+  display: inline-block;
+  text-align: center;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.confirmacao {
+  background-color: #12815c;
+  color: #ffffff;
+  border: 2px solid transparent;
+}
+
+.confirmacao:hover {
+  background-color: #e4e4e4;
+  color: #545454;
+  border: 2px solid #12815c;
+  transform: scale(1.05);
+}
+
+.botaovoltar {
+  background-color: #ccc;
+  color: #000;
+  border: 2px solid transparent;
+}
+
+.botaovoltar:hover {
+  background-color: #e4e4e4;
+  color: #545454;
+  border: 2px solid #ccc;
+  transform: scale(1.05);
+}
+
+.aviso {
+  text-align: center;
+  margin: 20px auto;
+  background: #fff3cd;
+  color: #856404;
+  padding: 15px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .links {
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .tabela-estilizada {
+    width: 95%;
+  }
+
+  .botoes {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .confirmacao,
+  .botaovoltar {
+    width: 80%;
+  }
+}

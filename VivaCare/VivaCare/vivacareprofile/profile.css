@@ -1,0 +1,76 @@
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url(/imagens/VivaCare.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+    margin-top: 3%;
+}
+
+.titulodosite {
+    display: flex;
+    margin-left: 9%;
+    margin-top: -4.7%;
+    font-size: 30px;
+    color: #66b881;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+}
+
+.links {
+    display: flex;
+    gap: 40px;
+    margin: -3% 60px 0 35%;
+}
+
+.links a {
+    color: #545454;
+    font-size: 34px;
+    text-decoration: none;
+}
+
+.voltar {
+    margin-left: 70%;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    background: #f3f0f0;
+    border-radius: 12px;
+}
+
+.container{
+    margin: auto;
+    margin-top: 5%;
+    width: 1500px;
+}
+
+.quadrado {
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+.profile{
+    display: flex;
+    margin: auto;
+    width: 150px;
+    height: auto;
+}
+
+.profile{
+    margin-top: 3%;
+}

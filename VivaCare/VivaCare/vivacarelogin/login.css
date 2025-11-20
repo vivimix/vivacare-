@@ -1,0 +1,181 @@
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url(/imagens/VivaCare\(1\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+    margin-top: 1%;
+}
+
+.titulodosite {
+    display: flex;
+    margin-left: 9%;
+    margin-top: -4.7%;
+    font-size: 30px;
+    color: #66b881;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+}
+
+.links {
+    display: flex;
+    gap: 40px;
+    margin: -3% 60px 0 35%;
+}
+
+.links a {
+    color: #545454;
+    font-size: 34px;
+    text-decoration: none;
+}
+
+.botao1,
+.botao2,
+.botao3 { 
+    color: #545454; 
+    font-size: 34px; 
+}
+
+.perfil{
+    width: 115px;
+    height: auto;
+    margin-left: 76%;
+    margin-top: 5%;
+}
+
+.input1 {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.5); 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 15px;
+    padding: 10px 15px;
+    width: 350px; 
+    height: 50px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.input1{
+    margin-top: 3%;
+    margin-left: 69%;
+}
+
+.icone1 {
+    width: 36px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.caixa {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    flex: 1; 
+    color: #000; 
+    font-family: 'Poppins', sans-serif;
+}
+
+.caixa::placeholder {
+    color: #666;
+}
+
+.input2 {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.5); 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px);
+    border-radius: 15px;
+    padding: 10px 15px;
+    width: 350px; 
+    height: 50px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.input2{
+    margin-top: 2%;
+    margin-left: 69%;
+}
+
+.icone2 {
+    width: 36px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.caixa2 {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    flex: 1; 
+    color: #000; 
+    font-family: 'Poppins', sans-serif;
+}
+
+.caixa2::placeholder {
+    color: #666;
+}
+
+.login {
+    background-color: #fff;
+    padding: 6px 18px;
+    border-radius: 25px;
+    font-weight: 500%;
+    transition: all 0.3s ease;
+    border: 4px solid #66b881;
+    color: #66b881; 
+}
+
+.login:hover {
+    background-color: #76d395;
+    color: #fff;
+    transform: scale(1.03);
+}
+
+.irlogin{
+    display: flex;
+    gap: 40px;
+    margin: -3% 60px 0 35%;
+}
+
+.irlogin a {
+    color: #00531a;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.irlogin{
+    margin-top: 20px;
+    margin-left: 77%;
+}
+
+.textodelogin{
+    color: #545454;
+    font-size: 25px;
+    margin-left: 68%;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+.textologin{
+    display: flex;
+    color: #00531a;
+    font-weight: 900;
+    font-size: 25px;
+    margin-left: 76%;
+    margin-top: -30px;
+}
